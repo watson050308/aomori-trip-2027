@@ -381,7 +381,7 @@ function renderDays(){
   var html="";
   DAYS.forEach(function(d){
     html+='<article class="day" id="'+d.id+'" data-date="'+d.date+'" data-dow="'+d.dow+'">';
-    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption></figure>';
+    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle">🔒詳細資訊</a></figure>';
     html+='<div class="day-head"><span class="dow day-date">'+d.date+'（'+d.dow+'）</span><h3>'+esc(d.theme)+'</h3></div>';
     html+='<ol class="timeline">';
     d.events.forEach(function(e){
