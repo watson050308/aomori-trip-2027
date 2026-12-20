@@ -381,13 +381,14 @@ function renderDays(){
   var html="";
   DAYS.forEach(function(d){
     html+='<article class="day" id="'+d.id+'" data-date="'+d.date+'" data-dow="'+d.dow+'">';
-    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a></figure>';
+    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption></figure>';
     html+='<div class="day-head"><span class="dow day-date">'+d.date+'（'+d.dow+'）</span><h3>'+esc(d.theme)+'</h3></div>';
     html+='<ol class="timeline">';
     d.events.forEach(function(e){
       var pending=e[3].some(function(t){return tagClass(t)==="pending";});
       html+='<li class="ev'+(pending?" pending":"")+'"><div class="time">'+esc(e[0])+'</div><div class="body">';
       html+='<span class="title"><a class="place" target="_blank" rel="noopener" href="'+maps(e[4])+'">'+esc(e[1])+'</a></span>';
+      if(e[1].indexOf('預約計程車')>=0)html+=' <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a>';
       e[3].forEach(function(t){html+='<span class="tag '+tagClass(t)+'">'+esc(t)+'</span>';});
       html+='<p class="desc">'+esc(e[2])+'</p>';
       if(e[5])html+='<div class="links"><a class="maplink official" target="_blank" rel="noopener" href="'+e[5]+'">🔗 '+esc(e[6]||"官方網站")+'</a></div>';
