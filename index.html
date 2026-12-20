@@ -265,7 +265,7 @@ footer a{display:inline-block;padding:4px 0}
 
 <section id="meals">
   <div class="sec-head"><h2>餐廳待選</h2><span class="sub">還沒選好的餐，一次看清楚</span></div>
-  <div class="alert"><strong>先講結論：</strong>真正定下來的只有 3/11 古川市場 のっけ丼早餐、3/12 酸湯溫泉午餐、3/13 大正浪漫喫茶室蘋果派；たか久三味線晚餐在等訂位開放（3/11 或 3/12 二選一）。其餘午晚餐與多數早餐都還沒選，建議優先找五天晚餐，再找弘前與暖爐列車那兩天的午餐。</div> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a>
+  <div class="alert"><strong>先講結論：</strong>真正定下來的只有 3/11 古川市場 のっけ丼早餐、3/12 酸湯溫泉午餐、3/13 大正浪漫喫茶室蘋果派；たか久三味線晚餐在等訂位開放（3/11 或 3/12 二選一）。其餘午晚餐與多數早餐都還沒選，建議優先找五天晚餐，再找弘前與暖爐列車那兩天的午餐。</div>
   <div class="meal-grid" id="mealGrid"></div>
 </section>
 
@@ -388,7 +388,7 @@ function renderDays(){
       var pending=e[3].some(function(t){return tagClass(t)==="pending";});
       html+='<li class="ev'+(pending?" pending":"")+'"><div class="time">'+esc(e[0])+'</div><div class="body">';
       html+='<span class="title"><a class="place" target="_blank" rel="noopener" href="'+maps(e[4])+'">'+esc(e[1])+'</a></span>';
-      if(e[1].indexOf('預約計程車')>=0)html+=' <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a>';
+      if(e[1].indexOf('預約計程車')>=0||e[1].indexOf('BR122')>=0||e[1].indexOf('BR121')>=0)html+=' <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a>';
       e[3].forEach(function(t){html+='<span class="tag '+tagClass(t)+'">'+esc(t)+'</span>';});
       html+='<p class="desc">'+esc(e[2])+'</p>';
       if(e[5])html+='<div class="links"><a class="maplink official" target="_blank" rel="noopener" href="'+e[5]+'">🔗 '+esc(e[6]||"官方網站")+'</a></div>';
