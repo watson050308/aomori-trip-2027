@@ -226,13 +226,13 @@ footer a{display:inline-block;padding:4px 0}
   <div class="grid c3">
     <div class="card">
       <h3>✈️ 航班（長榮）</h3>
-      <p><span class="big">3/10 BR122</span> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle">🔒詳細資訊</a><br>09:55 台北 TPE 起飛 → 14:20 抵達青森 AOJ（日本時間）</p>
+      <p><span class="big">3/10 BR122</span><br>09:55 台北 TPE 起飛 → 14:20 抵達青森 AOJ（日本時間）</p>
       <p><span class="big">3/15 BR121</span><br>15:30 青森起飛（日本時間）→ 19:00 抵達台北 TPE</p>
       <p class="muted small">兩段都要記得線上報到，列在待辦清單裡。</p>
     </div>
     <div class="card">
       <h3>🏨 住宿（5 晚同一間）</h3>
-      <p><a class="place" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%80%E3%82%A4%E3%83%AF%E3%83%AD%E3%82%A4%E3%83%8D%E3%83%83%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB%E9%9D%92%E6%A3%AE">青森大和 ROYNET 飯店</a> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle">🔒詳細資訊</a></p>
+      <p><a class="place" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%80%E3%82%A4%E3%83%AF%E3%83%AD%E3%82%A4%E3%83%8D%E3%83%83%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB%E9%9D%92%E6%A3%AE">青森大和 ROYNET 飯店</a> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a></p>
       <p>新町 1-11-16，青森站步行約 5 分鐘<br>禁菸標準雙床房 ×2・<b>無早餐</b></p>
       <p class="muted small">沒有早餐，所以多數早餐還要另外安排（見「餐廳待選」）。</p>
     </div>
@@ -265,7 +265,7 @@ footer a{display:inline-block;padding:4px 0}
 
 <section id="meals">
   <div class="sec-head"><h2>餐廳待選</h2><span class="sub">還沒選好的餐，一次看清楚</span></div>
-  <div class="alert"><strong>先講結論：</strong>真正定下來的只有 3/11 古川市場 のっけ丼早餐、3/12 酸湯溫泉午餐、3/13 大正浪漫喫茶室蘋果派；たか久三味線晚餐在等訂位開放（3/11 或 3/12 二選一）。其餘午晚餐與多數早餐都還沒選，建議優先找五天晚餐，再找弘前與暖爐列車那兩天的午餐。</div> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle">🔒詳細資訊</a>
+  <div class="alert"><strong>先講結論：</strong>真正定下來的只有 3/11 古川市場 のっけ丼早餐、3/12 酸湯溫泉午餐、3/13 大正浪漫喫茶室蘋果派；たか久三味線晚餐在等訂位開放（3/11 或 3/12 二選一）。其餘午晚餐與多數早餐都還沒選，建議優先找五天晚餐，再找弘前與暖爐列車那兩天的午餐。</div> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a>
   <div class="meal-grid" id="mealGrid"></div>
 </section>
 
@@ -381,7 +381,7 @@ function renderDays(){
   var html="";
   DAYS.forEach(function(d){
     html+='<article class="day" id="'+d.id+'" data-date="'+d.date+'" data-dow="'+d.dow+'">';
-    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle">🔒詳細資訊</a></figure>';
+    html+='<figure class="day-photo" style="margin:0"><img src="'+d.photo+'" alt="'+esc(d.photoAlt)+'" loading="lazy"><figcaption>'+esc(d.photoCap)+'</figcaption> <a href="private.html" style="display:inline-block;padding:3px 12px;border-radius:999px;background:#c0392b;color:#fff;text-decoration:none;font-size:13px;font-weight:600;vertical-align:middle;margin-left:8px">🔒詳細資訊</a></figure>';
     html+='<div class="day-head"><span class="dow day-date">'+d.date+'（'+d.dow+'）</span><h3>'+esc(d.theme)+'</h3></div>';
     html+='<ol class="timeline">';
     d.events.forEach(function(e){
