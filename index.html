@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=3"><text y=%22.9em%22 font-size=%2290%22>🍎</text></svg>">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
 <title>青森之旅互動行程</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -222,7 +222,6 @@ footer a{display:inline-block;padding:4px 0}
       <p><a class="place" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%80%E3%82%A4%E3%83%AF%E3%83%AD%E3%82%A4%E3%83%8D%E3%83%83%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB%E9%9D%92%E6%A3%AE">青森大和 ROYNET 飯店</a></p>
       <p>新町 1-11-16，青森站步行約 5 分鐘<br>禁菸標準雙床房 ×2・<b>無早餐</b></p>
       <p class="muted small">沒有早餐，所以多數早餐還要另外安排（見「餐廳待選」）。</p>
-      <p><a class="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%83%80%E3%82%A4%E3%83%AF%E3%83%AD%E3%82%A4%E3%83%8D%E3%83%83%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB%E9%9D%92%E6%A3%AE">📍 Google Maps</a></p>
     </div>
     <div class="card">
       <h3>🗺️ 玩法</h3>
@@ -378,9 +377,8 @@ function renderDays(){
       html+='<span class="title"><a class="place" target="_blank" rel="noopener" href="'+maps(e[4])+'">'+esc(e[1])+'</a></span>';
       e[3].forEach(function(t){html+='<span class="tag '+tagClass(t)+'">'+esc(t)+'</span>';});
       html+='<p class="desc">'+esc(e[2])+'</p>';
-      html+='<div class="links"><a class="maplink" target="_blank" rel="noopener" href="'+maps(e[4])+'">📍 Google Maps</a>';
-      if(e[5])html+='<a class="maplink official" target="_blank" rel="noopener" href="'+e[5]+'">🔗 '+esc(e[6]||"官方網站")+'</a>';
-      html+='</div></div></li>';
+      if(e[5])html+='<div class="links"><a class="maplink official" target="_blank" rel="noopener" href="'+e[5]+'">🔗 '+esc(e[6]||"官方網站")+'</a></div>';
+      html+='</div></li>';
     });
     html+='</ol><p class="day-foot">💡 '+esc(d.foot)+'</p></article>';
   });
